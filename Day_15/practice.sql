@@ -1,4 +1,4 @@
--- Day 15 Practice Queries
+-- Day 15 Practice Queries:
 
 -- Q1
 SELECT ENAME
