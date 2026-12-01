@@ -40,7 +40,7 @@ Answer the following:
 3. Give one example of a database used in everyday life.
 4. Explain why organizing data in tables can be useful.
 
-## Completion Checklist
+## Completion Checklist:
 
 - [ ] I understand what a database is.
 - [ ] I can explain DBMS and RDBMS.
