@@ -1,4 +1,4 @@
--- Day 9 Practice
+-- Day 9 Practice:
 
 CREATE TABLE TEST_EMPLOYEE (
     EMPNO INT,
