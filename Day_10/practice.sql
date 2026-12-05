@@ -1,4 +1,4 @@
--- Day 10 Practice
+-- Day 10 Practice:
 
 SELECT DEPTNO, SUM(SAL)
 FROM EMPLOYEE
