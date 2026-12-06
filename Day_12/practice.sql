@@ -1,4 +1,4 @@
--- Day 12 Practice Queries
+-- Day 12 Practice Queries:
 
 -- Q1
 SELECT E.ENAME, D.DNAME
