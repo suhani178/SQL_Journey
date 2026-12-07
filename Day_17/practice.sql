@@ -1,5 +1,4 @@
--- Day 17 Practice SQL
--- Topic: Date Functions
+-- Day 17 Practice SQL (Date Functions):
 
 -- Q1: Display the current date
 SELECT CURDATE();
