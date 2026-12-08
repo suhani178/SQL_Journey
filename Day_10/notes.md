@@ -1,5 +1,3 @@
-# Day 10 — notes.md
-
 # SQL Day 10 — Database, Tables, Data Types & INSERT
 
 ## 1. CREATE DATABASE
