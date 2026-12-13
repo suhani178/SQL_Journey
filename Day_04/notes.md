@@ -1,4 +1,4 @@
-# Day 04 — DISTINCT and ORDER BY
+# Day 04 — DISTINCT and ORDER BY:
 
 ## 1. DISTINCT
 
