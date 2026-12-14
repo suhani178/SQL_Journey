@@ -1,4 +1,4 @@
--- Day 8 Practice
+-- Day 8 Practice:
 
 SELECT DEPTNO, SUM(SAL)
 FROM EMP
