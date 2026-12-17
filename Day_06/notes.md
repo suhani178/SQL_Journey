@@ -1,4 +1,4 @@
-# Day 06 — Basic String Functions
+# Day 06 — Basic String Functions:
 
 ## UPPER()
 
