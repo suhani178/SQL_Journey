@@ -1,5 +1,5 @@
 
-# Day 02 — SQL Commands and Categories
+# Day 02 — SQL Commands and Categories:
 
 > **Objective:** Understand SQL command categories, identify common commands, and distinguish between database structure, data manipulation, permissions, and transactions.
 
