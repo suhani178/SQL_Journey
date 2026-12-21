@@ -1,4 +1,4 @@
--- Day 21 Practice SQL
+-- Day 21 Practice SQL:
 -- Topic: SQL Views
 
 -- Q1: Create a view to display employee names and salaries
