@@ -1,4 +1,4 @@
--- Day 19 Practice SQL
+-- Day 19 Practice SQL:
 -- Topic: Mixed SQL Revision
 
 -- Q1: Display employee names earning more than the average company salary
