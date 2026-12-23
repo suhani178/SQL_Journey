@@ -1,4 +1,4 @@
-# Day 16 Assignment - String Functions
+# Day 16 Assignment - String Functions:
 
 ## Q1
 
