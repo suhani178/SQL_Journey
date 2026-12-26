@@ -1,4 +1,4 @@
--- Day 20 Practice SQL
+-- Day 20 Practice SQL:
 -- Topic: SQL Problem Solving & Interview Practice
 
 -- Q1: Display all employee names
