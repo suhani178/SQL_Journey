@@ -1,4 +1,4 @@
-# SQL Day 11 — UPDATE Statement
+# SQL Day 11 — UPDATE Statement:
 
 ## 1. What is UPDATE?
 
