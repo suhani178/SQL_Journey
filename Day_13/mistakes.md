@@ -1,4 +1,4 @@
-Day 13 Mistakes
+Day 13 Mistakes:
 
 Mistake 1: Comparing Different Data Types
 
