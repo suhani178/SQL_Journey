@@ -1,4 +1,4 @@
-Day 12 Assignment:
+## Day 12 Assignment:
 
 LEFT JOIN, RIGHT JOIN and FULL JOIN
 
